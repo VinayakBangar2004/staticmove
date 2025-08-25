@@ -3,6 +3,10 @@ import { NavLink } from "react-router-dom";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  
+  const handleLinkClick = () => {
+    setOpen(false);
+  };
 
   return (
     <>
